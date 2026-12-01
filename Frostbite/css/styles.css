@@ -133,7 +133,7 @@ body {
    display: inline-block;  /* A span ignores width until you add this property */
    width: 90px;
    padding: 2px 0;
-   margin-left:8px;
+   margin-left: 8px;
    font-family: Arial, sans-serif;
    font-size: 0.75rem;
    text-align: center;
