@@ -118,7 +118,7 @@ body {
 }
 
 
-.menu-item h3 {
+.menu-Item h3 {
    margin: 0 0 5px;
    color: var(-color-red);
 }
@@ -178,12 +178,14 @@ th {
    padding: 20px;
    text-align: center;
    color: var(--color-cream);
-   
+
 }
 
 /* ----------------------------------------------------------
    STEP 6: PHASE 2 PREVIEW - BOX-SIZING
    (We will write this together.)
    ---------------------------------------------------------- */
-
+   * {
+      box-sizing: border-box;
+   }
 
