@@ -111,7 +111,7 @@ body {
 
 
 .menu-photo {
-   Float: left;
+   float: left;
    width: 120px;
    height: 120px;
    margin-right: 20px;
