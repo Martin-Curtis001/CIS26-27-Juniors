@@ -86,7 +86,7 @@
             </tr>
              <tr>
                 <td>9</td>
-                <td>Headset</td>
+                <td>Headphones</td>
                 <td></td>
                 <td></td>
                 <td></td>
