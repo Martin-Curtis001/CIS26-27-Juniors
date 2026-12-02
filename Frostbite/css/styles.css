@@ -101,12 +101,12 @@ body {
    STEP 4: MENU ITEM BOXES (CSS Cards)
    (We will write this together.)
    ---------------------------------------------------------- */
-.menu-Item {
+.menu-item {
    min-height: 120px;   /* Tall enough to hold the floated photo */
    padding: 15px;
    margin-bottom: 20px;
    border: 5px solid var(--color-cocoa);
-   background-color: black;
+   background-color: white;
 }
 
 
@@ -118,7 +118,7 @@ body {
 }
 
 
-.menu-Item h3 {
+.menu-item h3 {
    margin: 0 0 5px;
    color: var(--color-red);
 }
