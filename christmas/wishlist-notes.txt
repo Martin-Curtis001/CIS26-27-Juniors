@@ -86,9 +86,9 @@
             </tr>
              <tr>
                 <td>9</td>
-                <td>Headphones</td>
-                <td></td>
-                <td></td>
+                <td>Wired Headphones</td>
+                <td>45.95</td>
+                <td>https://www.walmart.com/ip/JBL-Tune-510BT-Wireless-on-ear-headphones-Black/436473700?classType=VARIANT&athbdg=L1800&from=/search</td>
                 <td></td>
                 <td></td>
             </tr>
