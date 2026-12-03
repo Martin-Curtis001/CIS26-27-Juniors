@@ -185,7 +185,7 @@ th {
    STEP 6: PHASE 2 PREVIEW - BOX-SIZING
    (We will write this together.)
    ---------------------------------------------------------- */
-   * {
+   /** {
       box-sizing: border-box;
-   }
+   }*/
 
