@@ -32,7 +32,7 @@ img {
     display: grid;
     grid-template-columns: auto auto auto;
     gap: 5px 25px;
-    gap-template-rows: auto;
+    grid-template-rows: auto;
     justify-content: start;
 }
 
