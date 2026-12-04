@@ -36,3 +36,8 @@ EX> grid-column: 1/4;
 
 grid-area: this property lists grid items start and ending row and column line numbers.
 EX> grid-area: 2 / 3 / 4;
+
+# naming grid items (sections)
+grid-area - this concept names sections of the grid and allows you to assign elements to certain sections.
+
+grid-template-areas - this property specifys the grid layout by using a named grid items.
