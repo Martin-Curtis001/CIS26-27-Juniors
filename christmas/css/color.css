@@ -4,5 +4,8 @@
     --color-reddish-orange: #A6401B;
     --color-brown: #422017;
     --color-red: #BF2315;
+
+    --color-reddish-orange-transparent: rgba(166, 64, 27, 0.55);
+    --color-dark-green-transparent: rgba(57, 59, 32, 0.65);
  }
     
