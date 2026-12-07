@@ -47,7 +47,14 @@ body {
     justify-content: center;
     align-items: center;
     background-image:
-        linear-gradient(var(--color-reddish-orange-transparent), var(--color-dark-green-transparent)),
+        linear-gradient(
+            135deg,
+            var(--color-light-orange),
+            var(--color-reddish-orange) 25%,
+            var(--color-red) 50%,
+            var(--color-brown) 75%,
+            var(--color-dark-green)
+        ),
         url('../img/header.jpg');
     background-position: center;
     background-size: cover;
