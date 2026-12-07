@@ -139,17 +139,7 @@ main {
     background: rgba(242, 175, 92, 0.25);
 }
 
-@media (max-width: 800px) {
-    .wishlist-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
 @media (max-width: 600px) {
-    .wishlist-grid {
-        grid-template-columns: 1fr;
-    }
-
     .site-nav nav ul {
         flex-wrap: wrap;
     }
