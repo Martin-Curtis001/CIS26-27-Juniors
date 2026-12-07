@@ -97,6 +97,16 @@ main {
     object-fit: cover;
 }
 
+.wish-image-placeholder {
+    display: grid;
+    min-height: 200px;
+    place-items: center;
+    padding: 1rem;
+    background: var(--color-light-orange);
+    color: var(--color-dark-green);
+    text-align: center;
+}
+
 .wish-item h2,
 .wish-item p,
 .item-details {
