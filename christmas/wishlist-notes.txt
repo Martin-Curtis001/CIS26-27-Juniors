@@ -87,8 +87,8 @@
              <tr>
                 <td>9</td>
                 <td>Wired Headphones</td>
-                <td>45.95</td>
-                <td>https://www.walmart.com/ip/JBL-Tune-510BT-Wireless-on-ear-headphones-Black/436473700?classType=VARIANT&athbdg=L1800&from=/search</td>
+                <td>$59.99</td>
+                <td>https://www.walmart.com/ip/SteelSeries-61606-Arctis-Nova-1-Multi-System-Gaming-Headset-Hi-Fi-Drivers-Comfort-Design-Ultra-Lightweight-Noise-Cancelling-Mic-PC-PS5-PS4-Switch-Xbo/829750319?wmlspartner=wlpa&selectedSellerId=0&veh=seo_fpl&cn=google<td>
                 <td></td>
                 <td></td>
             </tr>
