@@ -49,10 +49,18 @@ body {
 
 .site-nav nav {
     display: flex;
+    align-items: center;
+    gap: 1rem;
 }
 
 .site-nav nav ul {
     width: 100%;
+}
+
+.nav-decoration {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
 }
 
 .hero {
