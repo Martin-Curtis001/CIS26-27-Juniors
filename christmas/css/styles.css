@@ -158,23 +158,17 @@ main {
     margin-bottom: 1rem;
 }
 
-.item-details summary {
+.item-details {
+    display: block;
     padding: 0.65rem;
     border-radius: 0.35rem;
     background: var(--color-dark-green);
     color: white;
-    cursor: pointer;
+    text-decoration: none;
     text-align: center;
 }
 
-.item-details summary:hover,
-.item-details summary:focus-visible {
+.item-details:hover,
+.item-details:focus-visible {
     background: var(--color-reddish-orange);
-}
-
-.item-details p {
-    margin: 0.75rem 0 0;
-    padding: 0.75rem;
-    border-left: 4px solid var(--color-reddish-orange);
-    background: rgba(242, 175, 92, 0.25);
 }
