@@ -8,6 +8,9 @@ body {
 }
 
 .site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
     padding: 1rem;
     background-color: var(--color-dark-green);
 }
