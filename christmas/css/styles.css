@@ -7,6 +7,10 @@ body {
     font-family: Arial, sans-serif;
 }
 
+.index-page {
+    background-color: #dfe9df;
+}
+
 .site-nav {
     position: sticky;
     top: 0;
