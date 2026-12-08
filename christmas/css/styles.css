@@ -16,7 +16,7 @@ body {
     top: 0;
     z-index: 100;
     padding: 1rem;
-    background-color: var(--color-dark-green);
+    background-color: rgba(57, 59, 32, 0.85);
 }
 
 .site-nav nav ul {
