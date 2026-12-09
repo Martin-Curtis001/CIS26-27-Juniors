@@ -172,3 +172,34 @@ main {
 .item-details:focus-visible {
     background: var(--color-reddish-orange);
 }
+
+.site-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.5rem 2rem;
+    background-color: var(--color-dark-green);
+    color: white;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer img {
+    width: 60px;
+    height: 60px;
+}
+
+@media (max-width: 600px) {
+    .site-footer {
+        flex-direction: column;
+    }
+
+    .site-footer img {
+        width: 48px;
+        height: 48px;
+    }
+}
