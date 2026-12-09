@@ -225,3 +225,29 @@ html {
 #top {
     scroll-margin-top: 90px;
 }
+.hero::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 5rem;
+    background: linear-gradient(to bottom, transparent, #dfe9df);
+}
+main {
+    background: linear-gradient(
+        to bottom,
+        #dfe9df 0%,
+        #dfe9df 85%,
+        #dfe9df 85%
+    );
+}
+
+.site-footer {
+    background: linear-gradient(
+        to bottom,
+        #dfe9df,
+        var(--color-dark-green) 35%,
+        var(--color-dark-green)
+    );
+}
