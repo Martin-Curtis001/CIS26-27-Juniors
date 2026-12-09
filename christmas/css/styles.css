@@ -251,3 +251,19 @@ main {
         var(--color-dark-green)
     );
 }
+.hero {
+    min-height: 300px;
+    background-image: url('../img/header.jpg');
+    background-position: center;
+    background-size: cover;
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black 60%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        black 60%,
+        transparent 100%
+    );
+}
