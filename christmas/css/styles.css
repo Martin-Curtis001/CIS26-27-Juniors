@@ -5,11 +5,11 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: var(--color-red);
+    background-color: var(--color-reddish-orange-solid);
 }
 
 .index-page {
-    background-color: var(--color-red);
+    background-color: var(--color-reddish-orange-solid);
 }
 
 .site-nav {
@@ -75,10 +75,15 @@ body {
     align-items: center;
     background-image:
         linear-gradient(
+            to bottom,
+            transparent 45%,
+            var(--color-reddish-orange-solid) 100%
+        ),
+        linear-gradient(
             135deg,
             var(--color-light-orange),
             var(--color-reddish-orange) 25%,
-            var(--color-red) 50%,
+            var(--color-reddish-orange) 50%,
             var(--color-brown) 75%,
             var(--color-dark-green)
         ),
@@ -228,19 +233,6 @@ html {
 #wishlist,
 #top {
     scroll-margin-top: 90px;
-}
-.hero::after {
-    content: "";
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    height: 12rem;
-    background: linear-gradient(
-        to bottom,
-        transparent 0%,
-        var(--color-red) 100%
-    );
 }
 main {
     background: linear-gradient(
