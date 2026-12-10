@@ -120,7 +120,11 @@ main {
     overflow: hidden;
     border: 2px solid var(--color-red);
     border-radius: 0.75rem;
-    background: var(--color-red);
+    background: linear-gradient(
+        to bottom,
+        var(--color-brown) 0%,
+        var(--color-red) 100%
+    );
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
