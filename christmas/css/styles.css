@@ -5,11 +5,11 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: var(--color-reddish-orange-solid);
+    background-color: var(--color-dark-green);
 }
 
 .index-page {
-    background-color: var(--color-reddish-orange-solid);
+    background-color: var(--color-dark-green);
 }
 
 .site-nav {
@@ -188,7 +188,11 @@ main {
     justify-content: space-between;
     gap: 1rem;
     padding: 1.5rem 2rem;
-    background-color: var(--color-red);
+    background: linear-gradient(
+        to bottom,
+        var(--color-dark-green) 0%,
+        var(--color-red) 100%
+    );
     color: white;
     text-align: center;
 }
@@ -241,8 +245,4 @@ main {
         transparent 70%,
         var(--color-dark-green) 100%
     );
-}
-
-.site-footer {
-    background-color: var(--color-red);
 }
