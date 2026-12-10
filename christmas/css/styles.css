@@ -256,7 +256,6 @@ main {
     min-height: 300px;
     background-image:
         linear-gradient(
-            135deg,
             var(--color-light-orange),
             var(--color-reddish-orange) 25%,
             var(--color-red) 50%,
