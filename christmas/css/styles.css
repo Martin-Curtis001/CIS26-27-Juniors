@@ -155,11 +155,12 @@ main {
 
 .wish-item h2 {
     margin-top: 1rem;
-    color: var(--color-dark-green);
+    color: var(--color-light-orange);
 }
 
 .item-summary {
     flex: 1;
+    color: var(--color-light-orange);
 }
 
 .item-details {
