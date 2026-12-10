@@ -235,7 +235,7 @@ html {
     right: 0;
     bottom: 0;
     left: 0;
-    height: 6rem;
+    height: 8rem;
     background: linear-gradient(
         to bottom,
         transparent 0%,
@@ -246,7 +246,7 @@ main {
     background: linear-gradient(
         to bottom,
         var(--color-red) 0%,
-        var(--color-red) 85%,
+        var(--color-red) 70%,
         var(--color-dark-green) 100%
     );
 }
