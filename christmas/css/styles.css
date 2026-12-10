@@ -266,4 +266,9 @@ main {
         url('../img/header.jpg');
     background-position: center;
     background-size: cover;
+    mask-image: linear-gradient(
+        to bottom,
+        black 60%,
+        transparent 100%
+    );
 }
