@@ -67,6 +67,7 @@ body {
 }
 
 .hero {
+    position: relative;
     min-height: 300px;
     display: flex;
     flex-direction: column;
@@ -252,19 +253,4 @@ main {
 
 .site-footer {
     background-color: var(--color-dark-green);
-}
-.hero {
-    position: relative;
-    min-height: 300px;
-    background-image:
-        linear-gradient(
-            var(--color-light-orange),
-            var(--color-reddish-orange) 25%,
-            var(--color-red) 50%,
-            var(--color-brown) 75%,
-            var(--color-dark-green)
-        ),
-        url('../img/header.jpg');
-    background-position: center;
-    background-size: cover;
 }
