@@ -20,6 +20,7 @@
     background-color: lightskyblue;
     border-radius: 14px;
     background: white;
+    border: 3px solid #dc2626;
     box-shadow: 0 10px 24px rgba(0,0,0,0.35);
     transition: transform 0.3s, box-shadow 0.3s;
 }
@@ -41,7 +42,7 @@
     flex-direction: column;
     gap: 0.4rem;
     padding: 1.25rem 1.5rem 1.5rem;
-    border-top: 6px solid darkblue;
+    border-top: 6px solid #991b1b;
 }
 
 .card h3 {

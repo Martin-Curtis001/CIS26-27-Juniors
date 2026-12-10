@@ -38,7 +38,7 @@ img {
 
 #grid-container > div {
     text-align: center;
-    background: lightgreen;
-    border: 3px solid green;
+    background: #dc2626;
+    border: 3px solid #991b1b;
     padding: 20px
 }

@@ -118,7 +118,7 @@ main {
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    border: 2px solid var(--color-brown);
+    border: 2px solid var(--color-red);
     border-radius: 0.75rem;
     background: white;
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
@@ -171,7 +171,7 @@ main {
     display: block;
     padding: 0.65rem;
     border-radius: 0.35rem;
-    background: var(--color-dark-green);
+    background: var(--color-red);
     color: white;
     text-decoration: none;
     text-align: center;
@@ -179,7 +179,7 @@ main {
 
 .item-details:hover,
 .item-details:focus-visible {
-    background: var(--color-reddish-orange);
+    background: #991b1b;
 }
 
 .site-footer {
