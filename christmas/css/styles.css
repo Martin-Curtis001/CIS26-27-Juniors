@@ -267,7 +267,7 @@ main {
     background-size: cover;
     mask-image: linear-gradient(
         to bottom,
-        black 60%,
+        black 75%,
         transparent 100%
     );
 }
