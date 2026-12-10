@@ -19,7 +19,7 @@
     overflow: hidden;
     background-color: lightskyblue;
     border-radius: 14px;
-    background: white;
+    background: red;
     border: 3px solid #dc2626;
     box-shadow: 0 10px 24px rgba(0,0,0,0.35);
     transition: transform 0.3s, box-shadow 0.3s;
