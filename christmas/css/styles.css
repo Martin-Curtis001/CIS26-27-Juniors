@@ -5,10 +5,11 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
+    background-color: var(--color-red);
 }
 
 .index-page {
-    background-color: #dfe9df;
+    background-color: var(--color-red);
 }
 
 .site-nav {
@@ -234,24 +235,14 @@ html {
     bottom: 0;
     left: 0;
     height: 5rem;
-    background: linear-gradient(to bottom, transparent, #dfe9df);
+    background: linear-gradient(to bottom, transparent, var(--color-red));
 }
 main {
-    background: linear-gradient(
-        to bottom,
-        #dfe9df 0%,
-        #dfe9df 85%,
-        #dfe9df 85%
-    );
+    background-color: var(--color-red);
 }
 
 .site-footer {
-    background: linear-gradient(
-        to bottom,
-        #dfe9df,
-        var(--color-dark-green) 35%,
-        var(--color-dark-green)
-    );
+    background-color: var(--color-dark-green);
 }
 .hero {
     min-height: 300px;
