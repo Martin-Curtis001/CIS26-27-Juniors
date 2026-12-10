@@ -55,6 +55,7 @@ body {
 }
 
 .site-nav nav ul {
+    grid-column: 2;
     width: 100%;
 }
 
