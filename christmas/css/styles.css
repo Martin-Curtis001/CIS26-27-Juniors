@@ -177,7 +177,7 @@ main {
     padding: 0.65rem;
     border-radius: 0.35rem;
     background: var(--color-red);
-    color: white;
+    color: var(--color-light-orange);
     text-decoration: none;
     text-align: center;
 }

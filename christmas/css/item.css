@@ -45,15 +45,16 @@ img {
 
 .item-info {
     padding: 0.5rem;
+    color: var(--item-light);
 }
 
 .item-info h2 {
-    color: var(--item-dark);
+    color: var(--item-light);
 }
 
 .item-info .price {
     margin: 0.75rem 0;
-    color: var(--item-accent);
+    color: var(--item-light);
     font-size: 1.35rem;
     font-weight: bold;
 }
@@ -74,7 +75,7 @@ img {
     padding: 0.65rem 1rem;
     border-radius: 6px;
     background: var(--item-dark);
-    color: white;
+    color: var(--item-light);
     text-decoration: none;
 }
 
