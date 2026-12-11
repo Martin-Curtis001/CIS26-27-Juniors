@@ -73,14 +73,19 @@ img {
 .item-actions a {
     display: inline-block;
     padding: 0.65rem 1rem;
+    border: 2px solid var(--item-light);
     border-radius: 6px;
     background: var(--item-dark);
     color: var(--item-light);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
     text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-.item-actions a:hover {
+.item-actions a:hover,
+.item-actions a:focus-visible {
     background: var(--item-accent);
+    transform: translateY(-2px);
 }
 
 .hero-small {
