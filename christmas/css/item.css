@@ -77,10 +77,14 @@ img {
     background: var(--item-dark);
     color: var(--item-light);
     text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease,
+                padding 0.2s ease, transform 0.2s ease;
 }
 
-.item-actions a:hover {
+.item-actions a:hover,
+.item-actions a:focus-visible {
     background: var(--item-accent);
+    transform: translateY(-2px);
 }
 
 .hero-small {
