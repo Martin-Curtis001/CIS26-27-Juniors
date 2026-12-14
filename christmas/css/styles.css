@@ -59,7 +59,7 @@ body {
     grid-column: 2;
 }
 
-.menu-toggle {
+.site-nav .menu-toggle {
     display: none;
 }
 
@@ -322,7 +322,7 @@ main {
         height: 80px;
     }
 
-    .menu-toggle {
+    .site-nav .menu-toggle {
         display: block;
         padding: 0.45rem 1rem;
         border: 2px solid var(--color-light-orange);
