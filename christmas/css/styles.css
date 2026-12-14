@@ -2,10 +2,21 @@
     box-sizing: border-box;
 }
 
+:root {
+    --font-body: Arial, system-ui, sans-serif;
+    --font-heading: Georgia, sans-serif , serif;
+}
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: var(--font-body);
     background-color: var(--color-dark-green);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
 }
 
 .index-page {
