@@ -7,17 +7,21 @@
     <!-- Google Fonts link goes here -->
     <link rel="stylesheet" href="css/color.css">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body id="top" class="index-page">
     <header class="site-nav">
         <nav>
             <img class="nav-decoration" src="img/graphics/snowman.svg" alt="Snowman decoration">
-            <ul>
-                <li><a class="logo" href="index.html">My Wishlist</a></li>
-                <li><a href="#top">Home</a></li>
-                <li><a href="#wishlist">Wishlist</a></li>
-                <li><a href="https://santatracker.google.com" target="_blank">Santa</a></li>
-            </ul>
+            <div class="nav-menu">
+                <button class="menu-toggle" id="menuButton" aria-expanded="false" aria-controls="navLinks">Menu</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a class="logo" href="index.html">My Wishlist</a></li>
+                    <li><a href="#top">Home</a></li>
+                    <li><a href="#wishlist">Wishlist</a></li>
+                    <li><a href="https://santatracker.google.com" target="_blank">Santa</a></li>
+                </ul>
+            </div>
             <img class="nav-decoration" src="img/graphics/wreath.svg" alt="Wreath decoration">
         </nav>
     </header>
@@ -98,8 +102,7 @@
         <footer class="site-footer">
         <img src="img/graphics/bell.svg" alt="Christmas bell">
         <p>&copy; 2026 Christmas 2026 Wishlist</p>
-        <nav class="Footer navigation">
-            <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <nav class="footer-links">
             <ul>
                 <li><a class="logo" href="index.html">My Wishlist</a></li>
                 <li><a href="#top">Home</a></li>

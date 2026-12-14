@@ -55,6 +55,14 @@ body {
     gap: 1rem;
 }
 
+.site-nav .nav-menu {
+    grid-column: 2;
+}
+
+.menu-toggle {
+    display: none;
+}
+
 .site-nav nav ul {
     grid-column: 2;
     width: 100%;
@@ -314,7 +322,7 @@ main {
         height: 80px;
     }
 
-    .js .menu-toggle {
+    .menu-toggle {
         display: block;
         padding: 0.45rem 1rem;
         border: 2px solid var(--color-light-orange);
@@ -326,7 +334,7 @@ main {
         cursor: pointer;
     }
 
-    .js .nav-links {
+    .site-nav .nav-links {
         display: none;
         width: 100%;
         flex-direction: column;
@@ -334,11 +342,11 @@ main {
         padding-bottom: 0.5rem;
     }
 
-    .js .nav-links.open {
+    .site-nav .nav-links.open {
         display: flex;
     }
 
-    .js .nav-links .santa-link {
+    .site-nav .nav-links .santa-link {
         text-align: center;
     }
 }
